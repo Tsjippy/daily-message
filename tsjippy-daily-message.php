@@ -5,7 +5,7 @@ namespace TSJIPPY\DAILYMESSAGE;
 /**
  * Plugin Name:          Tsjippy Daily Message
  * Description:          This plugin adds the daily-message post type. Use it to display daily messages on frontend or send thrue e-mail or signal.
- * Version:              10.9.9
+ * Version:              11.0.0
  * Author:               Ewald Harmsen
  * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.0
